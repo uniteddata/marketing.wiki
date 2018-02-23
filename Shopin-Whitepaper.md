@@ -568,3 +568,28 @@ they did not agree with the decision individually.
 An ASIC is a specialized electronic device whose circuits are designed to do one specific operation
 very efficiently. In contrast,a general purpose processor that is programmable and can solve many
 problems by being directed at runtime by the software, which is loaded at the time of execution.
+
+## **SHOPIN FLOW V1.0 - TOKEN MODEL**
+
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/162955585@N05/38630708800/in/dateposted-public/" title="Screen Shot 2018-02-23 at 11.19.23 AM"><img src="https://farm5.staticflickr.com/4767/38630708800_fd50ccd029_b.jpg" width="1024" height="753" alt="Screen Shot 2018-02-23 at 11.19.23 AM"></a>
+
+## **Conclusion**
+Shopin is positioned to create an ecosystem
+where data is the coin of the realm.
+In this paradigm, shoppers and retailers are
+finally part of the same conversations while
+consumers are the driver’s seat.
+With consumers in charge of their data and
+the introduction of Shopin Tokens, retailers
+will be in a better position than ever before to
+service their customers.
+The more that consumers interact with
+retailers and each other in this tokenized
+economy, the greater the value of their data
+becomes.
+Control, visibility, value. Shopin is becoming
+the coin of the retail realm.
+
+**For the token resale visit:
+tokenpresale.shopin.com or
+email tokensale@shopin.com**
