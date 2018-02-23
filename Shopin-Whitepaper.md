@@ -93,7 +93,7 @@ marketing in 2014 (Forbes)
 Shopin is building a decentralized Amazon on the blockchain with a universal shopping profile and
 crypto currency for retail and eCommerce.
 
-### **Mission:**
+### **Mission**
 To work with retailers in onboarding their shoppers to create a Shopin profile and thus own their purchase
 data enabling the shopper to be the most accurate and current source of first party purchase data.
 This solution enables a new paradigm in more accurate product recommendations and marketing on
@@ -116,3 +116,37 @@ every retailer site, app, and store based on a full view of the shopper’s hist
 * 1-click checkout on every retail site
 * Manage any returns from your app
 * One wishlist for the whole web
+
+Shopin is the next step in personal data management, ownership and reward.
+By leveraging the power of the blockchain, Shopin will securely manage your personal data, including
+online shopping data, personal ID and payment information, and user credit reputation whilst delivering
+an Amazon-like experience and product recommendation for shoppers on every site they go to.
+Shopin will put the user in control of their historical purchase data from multiple retailers, and reward
+the user when retailers use it to enhance the shopping experience online.
+We believe that there is no better single source for a shopper’s purchase history than themselves, for
+them to control and share to shape how they experience the open
+retail web.
+
+### **What is Shopin?**
+1. Shopin is a single verified source of all personal shopping data.
+2. Shopin is an incentive management system for all retailers.
+3. Shopin is a verified identity source.
+4. Shopin securely manages your credit card information.
+5. Shopin puts all this information in the user’s control, allowing verified access by the user when
+visiting retail sites.
+6. Shopin secures the data using blockchain so it is always safe from prying eyes.
+7. Shopin allows retailers to reward shoppers with a cryptocurrency which they can offset against their
+online and in-store purchases
+
+### **The Shopin App and Wallet**
+
+Via the Shopin app, wallet and single-sign-on, shoppers will be recognized across the retail web via their
+historical purchase data. It’s a single way for the true understanding of who you are based on what you
+put value in to follow you to every site and ensure you have the most personal shopping experience, built
+just for you.
+1. Shopin will employ a mobile App which will store and distribute personal data in an encrypted form
+on the distributed file system.
+2. The App will secure all the data using standard encryption techniques.
+3. The Shopin App will also act as a wallet for the management of the Shopin tokens used as
+incentives in partnership with retailers.
+4. Shopin users will be able to log onto retailer websites using their Shopin login details (oAuth).
