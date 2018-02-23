@@ -149,4 +149,87 @@ on the distributed file system.
 2. The App will secure all the data using standard encryption techniques.
 3. The Shopin App will also act as a wallet for the management of the Shopin tokens used as
 incentives in partnership with retailers.
-4. Shopin users will be able to log onto retailer websites using their Shopin login details (oAuth).
+4. Shopin users will be able to log onto retailer websites using their Shopin login details (oAuth).\
+
+## **A Sustainable Solution**
+
+It’s time for a solution that puts verified purchase history data in the
+customer’s hands, and rewards the shopper for access to a constantly
+growing data pool.
+The more the pool grows, and the more the data is leveraged
+successfully, the more valuable the data becomes.
+We are creating an economy of verified data at Shopin, and shoppers
+are at the heart of our rewards mechanism. Our core benefits for
+consumers are:
+1. **Transparency and control:**
+See an activity feed of who is accessing your data and how it’s being
+used.Easily control permissions and sharing.
+2. **Accurate recommendations, reduced discovery:**
+By sharing your purchase history from multiple retailers, when logging
+onto a retailer site with your Shopin profile, retailers can give you a
+more personal “just for you” experience. This includes showing you
+the best products, the right size, and taste as well as giving you the
+right pricing deal based on what you actually pay for products. You
+even get one-click checkout on every site, just like Amazon.
+3. **Centralized management:**
+Wishlist products from any Shopin-powered retail site, and and a oneclick
+checkout -- no matter how many products or from where they
+originate. You can also track and manage all of your returns from one
+place.
+4. **Sharing:**
+Share access to your Shopin taste profile with friends and family so
+that they see the world of retail through your eyes, buying you the
+items you desire. You can also gift tokens to one another. 
+
+## **Why the Blockchain?**
+
+**Overarching Philosophy:**
+Shopin’s founding reason for existence is to create an economy of
+data for retail and customers’ interactions with retailers.Blockchain
+technology empowers Shopin to truly decentralize the ownership of
+shopper data and create an economy around shoppers and retailers
+that incentivizes both the retailer and the shopper to work together
+to deliver the best and most rewarding interaction for everyone. 
+
+**Why not a cloud solution?**
+Storing this data in a cloud database, on servers owned and
+controlled by any centralized company or entity, offers nothing new
+in the truly decentralized ideal of shoppers owning and controlling
+their data. To truly decentralize shopper data, the individual must
+store and own the rights to his/her data.
+
+**How will we achieve this goal?**
+To achieve this goal, we will use off-chain data store and trusted
+channels between the shopper and the retailer to record interaction
+and transactions.We are working with BigChainDB and iExec to
+distribute and decentralize the storage, computing power and
+Artificial Intelligence (AI) implementation and to manage the
+interaction with the Ethereum blockchain. This will minimize the
+cost of recording and validating transactions between retailers and
+shoppers, as well as store and backup shopper data on both the
+shopper’s device and on a decentralized file store.
+
+### **Purpose of the Shopin Token:**
+The Shopin Token, which we will use to incentivize retailers and shoppers to use, will serve as the
+medium of exchange for accessing data from the shopper in a variety of ways.
+Amongst the ways the retailer will use the token to entice the shopper:
+* share their data, so that the retailer can better service the shoppers needs through recommendations
+and marketing
+* loyalty
+* referrals
+* push advertising
+* pull advertising
+* gifting
+
+The shopper will use the token to retain the value of their interaction and sharing of their data in the
+form of blockchain-secured incentives available as value in future purchases.
+Because the tokens are fungible and easily circulated asset, they can be exchanged with anyone, who
+can then use the value of the token. This enables gifting of tokens between shoppers and even the
+donation of tokens by shoppers and/or retailers to third party entities.
+By enabling opt-in advertising, shoppers will be able to control the way they receive information on
+products, and retailers will lower their acquisition barriers and cost of each customer. This will allow
+retailers to redirect advertising budgets as rewards for shoppers who share their data and preferences
+with retailers in a targeted and secure way.
+We plan to use Ethereum’s Raiden implementation to manage the interaction with the blockchain and
+minimize the cost of recording and validating transactions between retailers and shoppers, as well as
+store and backup shopper data on both the shopper’s device, and on a decentralized file store. 
