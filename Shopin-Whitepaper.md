@@ -88,3 +88,31 @@ of data to show similar items to “audiences”.
 5. $20Bn+ spent by US retailers on behavioral
 marketing in 2014 (Forbes)
 
+## **Retail Rebooted: An Introduction**
+
+Shopin is building a decentralized Amazon on the blockchain with a universal shopping profile and
+crypto currency for retail and eCommerce.
+
+### **Mission:**
+To work with retailers in onboarding their shoppers to create a Shopin profile and thus own their purchase
+data enabling the shopper to be the most accurate and current source of first party purchase data.
+This solution enables a new paradigm in more accurate product recommendations and marketing on
+every retailer site, app, and store based on a full view of the shopper’s history and live purchase data.
+
+### **Retailer benefits**
+
+* Full view of the shopper’s profile
+* Increased transactional conversion
+* Decreased losses in marketing
+* Decreased returns
+* GDPR compliance
+
+### **Shopper benefits**
+
+* Great product recommendations
+* Securely own and control your data
+* Share your profile for perfect gifting
+* Amazon-like benefits, such as:
+* 1-click checkout on every retail site
+* Manage any returns from your app
+* One wishlist for the whole web
