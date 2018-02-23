@@ -1,5 +1,7 @@
 # **Shopin Whitepaper**
 
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/162955585@N05/39729991854/in/photostream/" title="logo_horizontal_color_invert v2-8"><img src="https://farm5.staticflickr.com/4705/39729991854_109c7ae044_b.jpg" width="1024" height="404" alt="logo_horizontal_color_invert v2-8"></a>
+
 ## **Retail Isn't Working**
 
 At the core of why retail isn’t working is a fundamental
