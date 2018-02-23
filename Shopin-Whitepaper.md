@@ -233,3 +233,47 @@ with retailers in a targeted and secure way.
 We plan to use Ethereum’s Raiden implementation to manage the interaction with the blockchain and
 minimize the cost of recording and validating transactions between retailers and shoppers, as well as
 store and backup shopper data on both the shopper’s device, and on a decentralized file store. 
+
+## **A Cryptocurrency For Retail**
+
+### **The Shopin Token:**
+
+Blockchain technology is empowering entrepreneurs to develop economic tools that incentivize user
+participation in their protocols and services. This new model is directly opposed to the status quo,
+where successful companies generate significant financial profit from recording user participation and
+their data in return for offering a service in, for example, social media eCommerce. These corporate
+services are free to use; however, the companies are not economically reciprocating true value with
+their users,putting them at unnecessary risk to identity theft and manipulation.
+Right now, the data market is the most robust market on earth. Nearly every company and government
+monitors digital footprints -- websites visited, items purchased, emails sent. One dominant property of a
+decentralized and cryptographically secured ledger is the accessibility to, and ultimately the protection
+of, consumer data from malicious or exploitive characters.
+
+The decentralized revolution is cost-effectively providing the infrastructure to ensure that no site or
+protocol needs to “own the data.” Moreover, the associated economic revolution lets users receive
+assets (in this case,tokens) for their participation. Now, instead of a system where companies protect
+valuable centralized databases by using the password “password” (looking at you, Equifax), data can
+be cryptographically secure on a blockchain, a better system of trust. Instead of making companies
+extremely rich by having users voluntarily giving out their own data, users can receive assets like tokens
+in return for their contribution to the ecosystem.
+Entrepreneurs who have long accepted that the users themselves are the rightful owners of their data
+now have a platform to empower and incentivize customers to use services and control access to their
+digital footprint. 
+
+Shopin respects consumer data rights and allows the users to decide if they wish to share their data
+with retailers and advertisers. We ask for permission and deliver experiential and economic value back
+to the user. Users’ retail data is attestable, and smart contracts maintain systems. At Shopin we see that user
+ownership of data is a non-negotiable component of client relationships. We strive to create a moral,
+reciprocal economy of data for both shoppers and retailers through our token economy. 
+
+### **Our Approach Is Easy:**
+
+1. Shoppers store their personal and transaction data in their profile, which lives on the blockchain.
+2. Retailers work with shoppers to negotiate a rate for shopper data.
+3. The retailer rewards the shopper with tokens in a value equivalent to their measured margin over
+time. ( We will marry physical -store and eCommerce data for the user via our mobile app).
+4. Shoppers can use those tokens to offset the full or partial price of goods bought from retailers --
+both online and physical stores.
+
+Shoppers receive rewards for their data should they choose to disclose it. Meanwhile, their data is as
+secure as it can be. 
