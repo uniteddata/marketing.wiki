@@ -366,4 +366,141 @@ on the exchange by selling not only to participants, but to the main users of th
 
 ## **Retailers Marketing Advantage**
 
+### **Generalized Opt-in Advertising**
+The Shopin app will serve as a direct line of
+communication from retailers to customers by
+offering customers more rewards when they
+respond to direct, opt-in advertising.
+This service can monetized by Shopin and serve
+as a source of rewards for customers who opt-in
+to the service. When a customer opts into the service, the Shopin
+App can receive push advertising from the retailer
+that is matched against the customer’s data and
+buying history, whilst the customer shares in part
+of the advertising revue.
 
+### **Specific Opt-in Advertising**
+Another feature of Shopin will be an opt-in system
+for advertising and promotions on specific
+products in which the user has recently expressed
+interest in buying. When users opt in this way, their interest will be
+sent to all retailers with the product they have
+selected, and retailers will have the opportunity to
+directly target deals for the customer.
+In both of the above cases, retailers will use tokens
+as incentives for shoppers in the ecosystem. 
+
+### **Referrals, Rewards**
+Shopin can facilitate a referral-based
+rewards system for the retailers using social
+media and referral links to products that the
+shopper shares with friends and family.
+Each shopper will be rewarded for future
+purchases made by the referral by receiving
+part of the retailer Shopin token incentives. 
+
+## **Shopin Architecture**
+
+### **1.1 Overview:**
+Shopin will facilitate the scalable transmission of Shopin Tokens using a Proof Of Stake Blockchain with
+built-in distributed database, featuring enterprise hardened scalable decentralized NoSQL database
+technology, with built-in NoSQL query capability and a robust permission system to manage access to
+data. Shopin will implement a proof of stake consensus algorithm which will associate permission to
+run full nodes with a minimum stake of tokens in the network.
+
+**1.1.a Shopin Profile:** The first and most fundamental entity on the blockchain will be a Shopin profile. This will serve as the basis for the shopper’s data storage in network.
+
+**1.1.b Personal Data:** The Shopin profile will form a key part of how individuals share and manage their private information with authorized retailers on an individual’s own terms. Retailers will be able to develop applications to allow for the retention of shopping data by getting their customers and will use incentives based on
+Shopin tokens.
+
+### **2. Background:**
+
+**2.1 Distributed Stack Architecture:** Shopin will run using a three-tiered DAPP architecture, which will employ the Ethereum blockchain at the top layer, enabling the management of Shapin tokens, and the smart contracts for the Shapin DAPP, and its own private blockchain based on BigchainDB, which will exist in a decentralized cloud
+architecture based in the iex.ec cloud
+
+**2.1.a Ethereum Blockchain:** Shopin will deploy the ERC20 tokens from an Ethereum smart contract during the token sale. The tokens will be distributed to all token sale participants during the token sale.
+Retailers will be supplied with Shopin tokens, which will be moved using atomic swap smart contracts
+to create the tokens on the Shopin Blockchain.
+
+**2.1.b. Private DAPP Nodes:** Using a decentralized cloud based virtual environment, Shopin will distribute the server around the world, which will provide not only redundancy and DOS attack protection but significant improvements on service delivery speed.
+
+**2.1.c Private Permissioned Blockchain:** Shopin will run an invite-only,permissioned blockchain distributed database, which will allow retail partners to host nodes for the blockchain. This architecture sufficiently decentralizes the control and security of the Shopin blockchain secures fast and close access to the database.
+
+### **2.2. Distributed Databases:**
+Our modern world of Google search, YouTube, Netflix, and Facebook would not be possible were it not
+for the massively distributed system they run on. To deliver such services at the scale of billions of
+users, every one of these ubiquitous services needs to have a robust and reliable distributed database
+underpinning every piece of data traversing the system. Shopin will deploy a blockchain solution that
+will be both fast and scalable and deliver on the transaction volume that will be required for the solution
+to service the retail clothing industry.
+
+### **2.3 Traditional Blockchain Scalability Constraints:**
+In traditional blockchain implementations, there are a number of factors that affect scalability and thus,
+mass adoption.
+
+### **2.4 Resource wastage:**
+A prime waste of resource can be observed in the first blockchain implementation of Bitcoin, in which
+vast amounts of energy are used to ensure network stability and consensus. This has led to an arms
+race in ASIC development to deliver the fastest hashing capabilities per dollar, burning a huge amount
+of electricity worldwide and requiring huge mining farms situated in centralized positions near power
+stations offering the best prices per Kilowatt Hour (kWh).
+
+### **2.5 Transaction Rate Oimitations:**
+Current consensus mechanisms result in limited transaction processing capability by constraining the
+amount of data that can be included in each block. This has resulted in Bitcoin being limited to a peak
+of about seven transactions per second utilizing the current block size.
+
+### **2.6 Transaction Speed Limitations:**
+Block time is another limiting factor. The speed at which a transaction can be verified is limited by
+the confidence in the immutability of the current state of the ledger. It is possible for a blockchain to
+experience short-term breaks in consensus and that full consensus is only reached after a number of
+additional blocks have been confirmed. This has led to a requirement by participating parties engaging
+in virtual asset transactions to wait for multiple confirmations before assets are made available to the
+receiver.
+
+### **2.7 Network Bandwidth as a Limitation to Adoption:**
+The biggest limitations are Internet connection bandwidth requirements for a traditional blockchain
+to operate at scale. If either Bitcoin and Ethereum was to be able to scale on-chain to millions of
+transactions per second, half a Terabyte (TB) of additional storage per day would be required. The
+network nodes would not be able to handle the corresponding bandwidth to maintain this amount of
+data. 
+
+### **3. Blockchain Scalability Requirements:**
+Shopin has identified key features required if the next generation of blockchains and the associated
+distributed applications is to be realized.
+
+**3.1.a No Centralization of the Underlying Consensus Mechanism:** By ensuring that only highly trusted individuals can run verifying nodes, the system insures maximum security as well as decentralizations of the consensus nodes. By implementing a permissioned system, the trust of the node operator is ensured. 
+
+**3.1.b Minimization of Wasted Energy:** The use of permissioning removes the need to use huge amounts of energy to validate the blockchain.
+
+**3.1.c Transaction Throughput That Scales with the Network:** By employing pooled voting to reach consensus, blocks are verified in a continuous, real-time directed acyclic graph of transactions. Tests have shown that 32 nodes can deliver more than 10,000 transactions per second.
+
+**3.1.d Confirmation Times as Low as 1.3 seconds for a Globally Distributed System:** Geographically centralized permissions blockchains running on BigChainDB have been tested in a
+single data center and can reach full consensus in less than 50 milliseconds.
+
+**3.1.e Minimizing Bandwidth and Storage Resource Requirements for Full Nodes:** Shopin’s distributed database blockchain constantly updates every node with new consensus votes, associated with new blocks of transactions. A reasonable replication factor will increase the blockchains data storage capacity in proportion to the number of nodes and will minimize bandwidth and storage requirements for the entire system.
+
+**3.1.f Efficient Storage and Replication of the Blockchain:** Because we will use a reasonably high replication factor, Shopin will lower the storage and bandwidth requirements for the blockchain database.
+
+**3.2 Shopin: a Scalable Retail Solution:** Shopin’s solution has taken advantage of highly reliable, tried and tested open source software. Shopin has deployed its solution in a novel way that will enable Shopin to deliver a decentralized, scalable retail solution for shoppers personal data -- delivering speed, throughput, reliability, and security with blockchain transparency and immutability.
+
+### **3.3 Performance:**
+Shopin’s blockchain architecture runs on standard hardware or in distributed cloud environments and
+network platforms with impressive results that have been experimentally verified by third parties.
+Shopin is not a cloud solution, it uses cloud solutions to facilitate the distributed Application. We plan
+to use iex.ec instead of Amazon, or Google cloud to perform the role of infrastructure for the purposes
+of running the distributed application.
+
+**3.3.a Block Time:** Using the power of a new blockchain pipeline and node-voting mechanism delivered by the underlying consensus algorithms, which are based on derivatives of the PAXOS consensus algorithm, Shopin can
+reach consensus at speeds only limited by the average latency between nodes. Given a global network
+evenly spread across the planet and a node-to-node latency of 150ms, full consensus can be reached
+in less than 1.5 seconds. No additional confirmations will be required after this, as there is no way for
+transactions to be charged once consensus has been reached. No future uncertainty exists on the state
+of the blockchain.
+
+**3.3.b Transaction Capacity:** Through experimental tests using 96 nodes, the private Shopin blockchain can process over 10,000 transactions per second per node, exceeding 2 million transactions per second during testing.
+
+**3.3.c Storage Capacity:** The Shopin blockchain can store and manage data and Shopin tokens, for every shopper, at the Petabyte (PB) range with a small number of nodes hosting large storage capacity.
+
+**3.4 Profile Security:** Shopin uses private keys to manage access to personal data and will use the Shopin distributed application to facilitate the management of a user’s private keys. We also propose a novel multi-signature key management system. Third party ID verification companies will be a key component in
+this key recovery process. 
