@@ -1,0 +1,90 @@
+# **Shopin Whitepaper**
+
+## **Retail Isn't Working**
+
+At the core of why retail isn’t working is a fundamental
+issue of not being able to have a full view of the customer.
+When the ecommerce customer comes to a retailer site,
+there is no way to know who they are. Even if they log into
+the site, the data gathered is only relevant to that retailer
+and is incomplete.
+This leads the retailer to turn to behavioral marketing
+solutions using big data sets that make assumptions
+on behavior. In addition the retailer buys third party data,
+which is outdated and unreliable. In many parts of the
+world, laws have been passed to stop this surreptitious
+gathering of data without user consent.
+* 83% of shoppers see value in being
+recognized with personalized
+experiences across all devices.
+(Magnetic, formerly MyBuys)
+* 73% prefer to do business with
+retailers who use personal
+information to make their shopping
+experiences more personal.
+(Accenture, via Digital Trends)
+* 88% think retailers should give
+them the flexibility to control how
+their personal information is being
+used to personalize their shopping
+experience. (Accenture, via Digital
+Trends)
+
+There is a place where all retailers share purchase data
+on a single customer and shoppers have a universal
+profile... Of course, it’s Amazon. This allows retailers to
+show consumers the right items, at the right price and for
+shoppers to manage all orders through a single console.
+**Shopin is bringing this and more to the open web**.
+
+### **Behavioral Marketing**
+If assumptions-based systems like behavioral
+marketing worked, then the retail world wouldn’t
+be scrambling for data.
+A good example: Imagine you go to Nike.com, look
+at 20 items and then go to Adidas.com and buy a
+pair of shorts.
+In the world of behavioral marketing the thinking
+would be:
+1. You saw the store, and are interested in what
+you saw;
+2. You must be really interested in what you
+browsed
+In the world of digital advertising, you will then be
+showered (retargeted) with ads for the 20 items
+you looked at in a 30-day period, when often you
+are not interested in those items at all. There is
+also no signal from Adidas to Nike telling them that
+you bought shorts.
+
+This is a clear example of how little retailers know
+about their customers. **7% of retailers recognize**
+**their customers across different devices and**
+**channels**. (Magnetic, Formerly MyBuys).
+Imagine the bleed on the industry.
+Without understanding purchase history across
+retailers there will never be an accurate view of the
+consumer.
+The only way this can happen is via a single shopper
+profile across all retailers owned and controlled by
+the shopper with the co-operation of the retailers
+acting as a to share the purchase history of the
+shopper to the profile.
+
+### **Market Statistics**
+1. There were 210MM active US online shoppers
+in 2015. 70% of them shop online monthly
+(Mintel)
+2. There were 1.4Bn active shoppers globally in
+2015 (Demand Institute)
+3. 85% of retailers are inconsistent with their
+messaging and marketing across multiple
+devices (Hubspot)
+4. For collaborative product recommendations
+to work, it takes 100MM points of data and it
+still fails horribly (MIT) - This is a method of
+comparing users to 100MM other user points
+of data to show similar items to “audiences”.
+5. $20Bn+ spent by US retailers on behavioral
+marketing in 2014 (Forbes)
+
