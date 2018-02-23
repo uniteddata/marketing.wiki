@@ -277,3 +277,57 @@ both online and physical stores.
 
 Shoppers receive rewards for their data should they choose to disclose it. Meanwhile, their data is as
 secure as it can be. 
+
+## **Shopin Token Dynamics**
+
+### **The Market**
+Retailers find it difficult to transact sales using loyalty points since
+most loyalty coin incentives have limited utility by being confined to
+just one or a very limited number of retailers.
+Shopin offers a common system that will allow incentive tokens
+rewarded by multiple retailers from multiple purchases to be
+pooled together and redeemed.The end result? A better overall user
+experience and an increase in average sales conversions amongst
+retailers participating in the network.
+The use of smartphones to manage and redeem the tokens also
+presents a far more interactive and compelling value for the user.
+Gone are the stack of loyalty cards in the wallet with an opaque and
+uncertain value. Shoppers will be able to see the actual monetary
+value in the app at anytime. Shoppers will be able to redeem this
+value by scanning QR codes on their smartphones into an online
+store’s digital payment system.
+Shopin effectively solves traditional, multi-retailer reward schemes
+by pooling multiple rewards from multiple retailers into a single,
+universal reward system.
+
+### **Data Value Dynamics:**
+The core premise at the heart of Shopin’s token is that data has value.
+1. In retail and advertising purchase history is the most valuable
+data.
+2. The more the data is used successfully to increase transactional
+ROI, the more the user is verified and the more valuable the data
+becomes.
+3. When each source of data contains more layered and crossverified
+data, the value of the total data set increases. The value
+of that set is related to the value of the transactional lift when it
+is leveraged. 
+
+### **The Shopin Token:**
+Shopin will employ a digital token that will be used to manage incentives offered by retailers. This token will
+be an integral part of the economy around data sharing and validation on the Shopin network. Shoppers
+will be rewarded each time their data is used by retailers for analytics on their own websites.
+
+### **What is the purpose of the Shopin Token?**
+Shopin is building the most valuable data source for marketing and sales conversions; an attestable,
+continually updated, lifetime value of a shopper based on purchase data.
+This means we understand all the purchases of the shopper in context across the whole web, ranging
+from conversions and returns to whether they are a full price or discount customer. As a result, Shopin
+understands the true lifetime margin value of a customer’s. The Shopin token is a tool used by retailers
+to access that value and loyalty of the shopper, whilst the shopper is paid with a cryptocurrency they can
+redeem on purchases at any retailer.
+
+### **Understanding the True LTV of a Shopper**
+We are building an economy of purchase data
+and one-to-one model for retailers
+
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/162955585@N05/25569205957/" title="Screen Shot 2018-02-23 at 10.34.22 AM"><img src="https://farm5.staticflickr.com/4676/25569205957_41509b6883_b.jpg" width="1024" height="289" alt="Screen Shot 2018-02-23 at 10.34.22 AM"></a>
