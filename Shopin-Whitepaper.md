@@ -334,9 +334,36 @@ and one-to-one model for retailers
 
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/162955585@N05/25569205957/" title="Screen Shot 2018-02-23 at 10.34.22 AM"><img src="https://farm5.staticflickr.com/4676/25569205957_41509b6883_b.jpg" width="1024" height="289" alt="Screen Shot 2018-02-23 at 10.34.22 AM"></a>
 
-### **How the token will be used:**
+### **How the Token Will be Used:**
 Retailers reward shoppers with Shopin Tokens that shoppers can
 spend within Shopin-enabled retailers, offsetting the token value
 against their total purchase.
 
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/162955585@N05/39729998904/in/photostream/" title="Screen Shot 2018-02-23 at 10.34.30 AM"><img src="https://farm5.staticflickr.com/4652/39729998904_363afb5b93_b.jpg" width="1024" height="758" alt="Screen Shot 2018-02-23 at 10.34.30 AM"></a>
+
+1.5 BN tokens will be allocated in the token sale (capped), of which 33% will be allocated for the incentive
+economy.
+
+### **Incentivizing Retailer Launch Partners to Adopt:**
+The ultimate question of a utility token is: how do I make sense of the adoption cycle and ensure these is
+a reason for utility and for holding onto the tokens?
+Since we are in a nascent stage of this market, and we know retailers will hesitate to enter into a tokenized
+economy, we are implementing several innovative strategies to help kickstart the value of the Shopin
+token on the exchange:
+1. Retailers pay to receive product recommendations on their pilot SaaS contracts (for 18 months) based
+on a percentage of transactional sales lift.
+2. To advertise on the shopper profile and engage in other programs, the retailer needs to pay in tokens,
+which shoppers can redeem to offset purchase prices.
+3. To kickstart the adoption of the token, Shopin will offset 30% - 50% of the retailer contract value by
+purchasing tokens from the exchange and from the retailer incentive allocation pool (50% allocation
+from each - i.e. 1/2 the tokens from the exchange, and 1/2 the tokens from the retailer incentive
+allocation pool.).
+
+This creates a system of immediate adoption into the ecosystem and invigorates the value of the token
+on the exchange by selling not only to participants, but to the main users of the token as well. 
+
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/162955585@N05/39730126634/in/dateposted-public/" title="Screen Shot 2018-02-23 at 10.45.53 AM"><img src="https://farm5.staticflickr.com/4670/39730126634_458014006c_b.jpg" width="1024" height="307" alt="Screen Shot 2018-02-23 at 10.45.53 AM"></a>
+
+## **Retailers Marketing Advantage**
+
+
