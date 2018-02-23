@@ -502,5 +502,69 @@ of the blockchain.
 
 **3.3.c Storage Capacity:** The Shopin blockchain can store and manage data and Shopin tokens, for every shopper, at the Petabyte (PB) range with a small number of nodes hosting large storage capacity.
 
-**3.4 Profile Security:** Shopin uses private keys to manage access to personal data and will use the Shopin distributed application to facilitate the management of a user’s private keys. We also propose a novel multi-signature key management system. Third party ID verification companies will be a key component in
+### **3.4 Profile Security:** 
+Shopin uses private keys to manage access to personal data and will use the Shopin distributed application to facilitate the management of a user’s private keys. We also propose a novel multi-signature key management system. Third party ID verification companies will be a key component in
 this key recovery process. 
+
+### **3.5 Distributed Application Architecture:**
+Shopin will be deployed as a blockchain alongside a distributed application that will extend the base
+interface of the system to the individual via a web wallet, which will function as the interface for profile
+management, retailer subscription, and a permission management console.
+
+**3.5.a DApp Nodes:** The distributed application will run on Shopin nodes,which will also be on a distributed web services platform running on top of iex.ec distributed cloud, allowing for the servicing and running of the primary DAPP supporting the Shopin blockchain. APIs will allow independent retailers running on their own systems to interact with the database to store and retrieve data from individuals’ data store. Permissions allocation via retailer subscription by the individual will ensure that each retailer is isolated from shopper other private data. In other words, retailers will only have access to data permissioned to them by the shopper. By default, retailers only get access to data they created with the permission of the shopper, the shopper can revoke this at any time. other retailers do not have access to data they do not have permission to.
+
+**3.5.b Distributed Cloud Architecture:** Shopin will be deployed using standardized Docker containers which will be able to run on any docker enabled platform, including a personal computer, Google Cloud, Amazon AWS, and decentralized clouds such as iex.ec.
+
+**3.5.c Docker Containers:** A docker container is a virtual operating environment that facilitates the standardization of all application packages intended to fulfill a specific software need. A container can take customized configurations initiated at startup.
+
+## **Glossary of Terms:**
+
+### **4.1 Blockchain**
+An immutable decentralized ledger with no third party trust required to validate the authenticity of
+transactions involving the transfer of assets.
+
+### **4.2 Bitcoin**
+The first practical implementation of a blockchain
+
+### **4.3 SQL Databases**
+Databases that store data in tabular format and use a query language that addresses entries based on
+table names and column headers.
+
+### **4.4 NoSQL Databases**
+A database that stores data in a format consisting of key-value pairs or a graph.
+
+### **4.5 Distributed Databases**
+A database that makes use of more than one hardware I software system on a network which can be
+geographically separated, to store and retrieve data that is replicated across the network, and may be
+split into subsets of the full dataset to achieve efficiency gains.
+
+### **4.6 Replication Factor**
+This refers to the degree to which data in a distributed database is split into smaller subsets of the
+full database in order to achieve efficiency gains in storage, bandwidth utilization, data delivery and
+processing capability.
+
+### **4.7 Immutable**
+This refers to the property of a record when it cannot be changed after it is created.
+
+### **4.8 Zero Knowledge Proofs**
+A method by which one individual can exchange proof of knowledge or lack thereof, of a certain
+secret, without revealing the secret to the asking party, and without an observer being able to
+determine if the holder of the secret is in fact in possession of the secret.
+
+### **4.9 Node**
+A node is a reference to a single computer system in a network of similar computer systems that work
+together as a distributed solution for the delivery of a network service, such as processing, storage,
+databases, network traffic routing. In general, nodes are agnostic and stateless as far as the network is
+concerned and can be removed without affecting the service delivery of the system.
+
+### **4.10 Consensus**
+Consensus describes a group dynamic in which decisions are decided by a majority within a group with
+the intention of resolving group disputes without the use of a
+third-party mediator. Usually, all parties in the group agree before reaching consensus that once
+consensus is reached, all parties in the group accept the outcome of the consensus decision even if
+they did not agree with the decision individually.
+
+### **4.11 ASIC**
+An ASIC is a specialized electronic device whose circuits are designed to do one specific operation
+very efficiently. In contrast,a general purpose processor that is programmable and can solve many
+problems by being directed at runtime by the software, which is loaded at the time of execution.
