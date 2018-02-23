@@ -326,8 +326,15 @@ understands the true lifetime margin value of a customer’s. The Shopin token i
 to access that value and loyalty of the shopper, whilst the shopper is paid with a cryptocurrency they can
 redeem on purchases at any retailer.
 
-### **Understanding the True LTV of a Shopper**
+### **Understanding the True Life Time Value (LTV) of a Shopper**
 We are building an economy of purchase data
 and one-to-one model for retailers
 
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/162955585@N05/25569205957/" title="Screen Shot 2018-02-23 at 10.34.22 AM"><img src="https://farm5.staticflickr.com/4676/25569205957_41509b6883_b.jpg" width="1024" height="289" alt="Screen Shot 2018-02-23 at 10.34.22 AM"></a>
+
+### **How the token will be used:**
+Retailers reward shoppers with Shopin Tokens that shoppers can
+spend within Shopin-enabled retailers, offsetting the token value
+against their total purchase.
+
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/162955585@N05/39729998904/in/photostream/" title="Screen Shot 2018-02-23 at 10.34.30 AM"><img src="https://farm5.staticflickr.com/4652/39729998904_363afb5b93_b.jpg" width="1024" height="758" alt="Screen Shot 2018-02-23 at 10.34.30 AM"></a>
